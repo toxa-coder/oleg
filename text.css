@@ -1,0 +1,32 @@
+/* ===== ОРИГИНАЛЬНЫЕ СТИЛИ ===== */
+.text { text-align: center; color: #ffffff; font-family: 'Palatino Linotype', serif; font-size: 25pt; text-shadow: 3px 3px 4px rgb(0, 255, 242), 0 0 1em black; }
+.zagolovok { text-align: left; color: #ffffff; font-family: 'Palatino Linotype', serif; font-size: 25pt; text-shadow: 3px 3px 4px rgb(0, 255, 242), 0 0 1em black; }
+.zagolovok1 { text-align: center; color: #ffffff; font-family: 'Palatino Linotype', serif; font-size: 25pt; text-shadow: 3px 3px 4px rgb(0, 255, 242), 0 0 1em black; }
+.zagolovok3 { font-family: 'Palatino Linotype', serif; color: #00eeff; text-shadow: 3px 3px 4px rgb(0, 0, 0), 0 0 1em rgb(0, 0, 0); font-size: 12pt; }
+.text6 { text-align: center; color: #ffffff; font-family: 'Palatino Linotype', serif; font-size: 50pt; text-shadow: 3px 3px 4px rgb(0, 255, 242), 0 0 1em black; }
+.text2 { text-align: center; margin-top: 100px; color: #ffffff; font-family: 'Palatino Linotype', serif; font-size: 25pt; text-shadow: 3px 3px 4px rgb(0, 255, 242), 0 0 1em black; }
+.perexod1, .perexod2, .perexod3 { font-family: 'Palatino Linotype', serif; color: rgb(0, 255, 242); text-decoration: none; cursor: pointer; }
+.osd { text-align: left; margin-top: 100px; color: #ffffff; font-family: 'Palatino Linotype', serif; font-size: 25pt; text-shadow: 3px 3px 4px rgb(0, 255, 242), 0 0 1em black; }
+.faw { font-family: 'Palatino Linotype', serif; color: rgb(0, 0, 0); text-shadow: 3px 3px 4px rgb(0, 0, 0), 0 0 1em rgb(0, 0, 0); }
+.fawq { text-shadow: 3px 3px 4px rgb(0, 0, 0), 0 0 1em rgb(0, 0, 0); color: #00eeff; font-family: 'Palatino Linotype', serif; -webkit-transition: all 0.5s ease; transition: all 0.5s ease; text-decoration: none; }
+.fawq:hover { color: #0026ff; }
+
+/* ===== СТИЛИ МАКЕТА И ПЕРЕКЛЮЧЕНИЯ ===== */
+body { margin: 0; padding: 0; background-color: #0a0a0a; min-height: 100vh; box-sizing: border-box; }
+.main-layout { display: flex; min-height: 100vh; }
+.left-panel { width: 300px; background-color: #111; padding: 30px 20px; border-right: 1px solid #333; box-sizing: border-box; }
+.left-panel nav { margin-top: 20px; display: flex; flex-direction: column; gap: 15px; }
+.left-panel nav a { font-size: 18pt; display: block; margin-bottom: 5px; }
+.left-panel nav a:hover, .left-panel nav a.active { color: #0026ff; text-decoration: underline; }
+.right-panel { flex: 1; padding: 40px; overflow-y: auto; box-sizing: border-box; }
+.osd p { margin: 12px 0; line-height: 1.4; }
+.osd ul { margin: 10px 0 10px 20px; line-height: 1.5; color: #ffffff; font-size: 18pt; text-shadow: 2px 2px 3px rgba(0,255,242,0.5); }
+.osd li { margin-bottom: 8px; }
+
+/* Анимация и логика переключения разделов */
+.page-content { display: none; animation: fadeIn 0.4s ease-in-out; }
+.page-content.active { display: block; }
+@keyframes fadeIn { 
+    from { opacity: 0; transform: translateY(10px); } 
+    to { opacity: 1; transform: translateY(0); } 
+}
